@@ -29,8 +29,8 @@ Additional figures, all 18 firmware cases and actual MQTT receipts are in [docs]
 ## Run the browser simulator
 
 ```powershell
-git clone https://github.com/rizzit17/SmartAgri.git
-cd SmartAgri
+git clone https://github.com/shreyah101/SmartAgri-IoT.git
+cd SmartAgri-IoT
 python simulator/server.py
 ```
 
