@@ -1,8 +1,6 @@
 # SmartAgri
 
-An ESP32 agriculture prototype with a Streamlit dashboard, a reproducible browser simulator and a tested Wokwi circuit. **Rishit Chaudhary (23BCT0157)** and **Siddharth Verma (23BCT0159)**. Faculty supervisor: Dr. Syamasudha Veeragandham.
-
-[Open Wokwi](https://wokwi.com/projects/478323582523545601) · [Editable research paper](research/ProgIoT%20DA-7%20Research%20Paper%20Rishit%2023BCT0157.docx) · [Simulation supplement](research/SmartAgri%20Wokwi%20Simulation%20Test%20Cases.docx) · [Review submissions](reviews/SUBMISSION_GUIDE.md) · [Wokwi evidence](docs/wokwi-evidence/README.md)
+An ESP32 agriculture prototype with a Streamlit dashboard, a reproducible browser simulator and a tested Wokwi circuit. 
 
 Reported control experiments use synthetic inputs, accelerated timers and an LED pump surrogate. Public-dataset crop scores have not been validated against physical soil sensors or field crop suitability.
 
@@ -17,12 +15,6 @@ Reported control experiments use synthetic inputs, accelerated timers and an LED
 ![Hot/dry input with fuzzy and threshold decisions](docs/simulation/paper-dry-hot.jpg)
 
 ![Executed browser regression checks](docs/simulation/paper-checks.jpg)
-
-**Wokwi circuit with Serial output**
-
-![Wokwi normal input with full circuit and Serial Monitor](docs/wokwi-evidence/screenshots/TC01-normal-initial-command.jpg)
-
-![Injected fault stops the output](docs/wokwi-evidence/screenshots/TC09-fault-during-active-dose-stops-gpio.jpg)
 
 Additional figures, all 18 firmware cases and actual MQTT receipts are in [docs](docs/).
 
@@ -132,8 +124,4 @@ tests/                       Isolated Streamlit regression tests
 
 The editable paper is 25 pages with 12 figures, including the physical hardware photograph and six additional Wokwi screenshots arranged two per page across three pages. The separate simulation supplement preserves the full circuit-and-Serial and browser screenshot evidence.
 
-## Base paper and submissions
 
-Review-1 uses Senapaty, Ray and Padhy, *Agriculture* **14(8), 1256 (2024)**, DOI [10.3390/agriculture14081256](https://doi.org/10.3390/agriculture14081256). The original open-access PDF and [Q1 verification](reviews/review1/base-paper/Q1_VERIFICATION.md) are included. Its crop-classification results do not become SmartAgri results.
-
-[Submission guide](reviews/SUBMISSION_GUIDE.md) maps each Moodle review to its ZIP. The Review-3 paper filename includes both student registration numbers; the canonical paper retains its original name. Third-party papers retain their stated licences. This repository does not add a new licence grant for project code.
